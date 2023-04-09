@@ -52,3 +52,19 @@ namespace ACM_TestPlugin
 * Description -> the description of your command
 * InputProperties -> the given parameter from the user
 * Command() -> the main function of your command
+
+## The ACMConsole
+The ``ACMConsole`` class provides you with useful functions for your command and is automatically set up in your ``ACM_ICommand`` class.
+There are currently only a few pre-built features, but more will be added in the future.
+
+### Variables
+| var  | Description |
+| ------------- | ------------- |
+| computerscript cmp | The currently linked ``computerscript`` |
+
+### Methods
+
+| Method  | Description |
+| ------------- | ------------- |
+| Write(String)  | Writes the specified string to the defined ``computerscript`` screen.  |
+| WriteLine(String)  | Writes the specified string value, followed by the current line terminator, to the defined ``computerscript`` screen.  |
