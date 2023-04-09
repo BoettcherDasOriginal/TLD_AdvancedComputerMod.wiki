@@ -1,6 +1,8 @@
 # API Documentation
+- [Project Setup](https://github.com/BoettcherDasOriginal/TLD_AdvancedComputerMod/wiki/API-Documentation#project-setup)
+- [Adding Commands](#adding-commands)
+- [The ACMConsole](#the-acmConsole)
 
-coming soon...
 
 ## Project Setup
 
