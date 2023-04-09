@@ -11,9 +11,8 @@ If your not using Visual Studio, just make sure that u attach ``TLD_AdvancedComp
 
 ## Adding Commands
 
-The ``ACM_ICommand`` class makes it easy to add new commands to the computer without having this stupid ``?Syntax Error`` written on the screen.
+The ``ACM_ICommand`` class makes it easy to add new commands to the computer without having this stupid ``?Syntax Error`` written on the screen.<br>
 To add a command to the computer, you just need to write a class that uses the ``ACM_ICommand`` class.
-
 
 ```c#
 //https://github.com/BoettcherDasOriginal/TLD_AdvancedComputerMod/blob/main/ACM_TestPlugin/ACM_TestPlugin.cs
